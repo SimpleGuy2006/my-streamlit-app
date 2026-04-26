@@ -1,0 +1,6 @@
+streamlit==1.32.2
+pandas==2.2.1
+pillow==10.2.0
+plotly==5.20.0
+google-generativeai
+streamlit-geolocation
